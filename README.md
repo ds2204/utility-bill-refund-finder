@@ -2,7 +2,7 @@
 
 An audit of 2,840 commercial electric bills against Con Edison's published tariff. It recalculates every bill, works out why each wrong one is wrong, decides how much can still be claimed, and drafts the claim letters with Claude. Nothing Claude writes is accepted until it has been checked against the tariff and the billing data.
 
-**The tariff and rates are real and public. The customers, meter readings, bills and errors are synthetic.** Nothing here is a finding about Con Edison or a real customer.
+**The tariff and rates are real and public. The customers, meter readings, bills and errors are synthetic.** Nothing here is a finding about Con Edison or a real customer. This is an independent portfolio project and is not affiliated with or endorsed by Con Edison.
 
 | Result | |
 |---|---|
