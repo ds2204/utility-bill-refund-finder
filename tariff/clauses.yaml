@@ -1,0 +1,62 @@
+# The only provisions a claim letter may cite. `excerpt` is short verbatim text and is the
+# only wording a letter may put in quotation marks. `summary` is our own plain-English reading.
+# `causes` lists which finding types the clause supports.
+- id: rate-leaf-sc2
+  leaf: "397"
+  title: SC 2 General - Small, Rate I
+  causes: [CLASS_SHOULD_BE_SC9, CLASS_SHOULD_BE_SC2, WRONG_SEASON]
+  summary: Monthly customer charge plus a per-kWh delivery charge, higher in June through September. No demand charge.
+- id: rate-leaf-sc9
+  leaf: "445"
+  title: SC 9 General - Large, Rate I
+  causes: [CLASS_SHOULD_BE_SC9, CLASS_SHOULD_BE_SC2, WRONG_TENSION, WRONG_METER, NON_COINCIDENT, WRONG_SEASON]
+  excerpt: per kW of maximum demand
+  summary: Demand and energy delivery charges, with separate low tension and high tension columns. Summer demand rates apply June through September.
+- id: sc2-transfer
+  leaf: "401"
+  title: SC 2 Special Provision C
+  causes: [CLASS_SHOULD_BE_SC9]
+  excerpt: exceeds 10 kilowatts of maximum demand in two consecutive months
+  summary: After two consecutive months above 10 kW, the customer is billed under the classification that fits its use from then on.
+- id: sc9-transfer
+  leaf: "457"
+  title: SC 9 Special Provision C
+  causes: [CLASS_SHOULD_BE_SC2]
+  excerpt: will thereafter be billed under SC 2
+  summary: After 12 consecutive months with maximum demand at or under 5 kW, the customer moves to SC 2.
+- id: max-demand
+  leaf: "84"
+  rule: "10.4"
+  title: Maximum demand
+  causes: [WRONG_METER, NON_COINCIDENT]
+  excerpt: maximum demand shall be the highest 30-minute integrated demand occurring during the billing period
+  summary: Billed demand is the highest 30-minute reading in the billing period.
+- id: plural-meters
+  leaf: "88"
+  rule: "10.8"
+  title: Plural meters (Revision 5)
+  effective: 2026-02-01
+  causes: [NON_COINCIDENT]
+  summary: From February 1, 2026, accounts with more than one AMI meter are billed on coincident maximum demand. Before that date the default was to add the meters' peaks, so earlier months are not claimable.
+- id: sbc
+  leaf: "355"
+  rule: "26.4"
+  title: System Benefits Charge
+  causes: [SBC_STALE_RATE, SBC_CHARGED_TWICE]
+  summary: The surcharge is billed at the rate on the statement in effect for the month.
+- id: interest
+  leaf: "103"
+  rule: "12.2"
+  title: Interest on overpayments
+  causes: [CLASS_SHOULD_BE_SC9, CLASS_SHOULD_BE_SC2, WRONG_TENSION, WRONG_METER, NON_COINCIDENT, WRONG_SEASON, SBC_STALE_RATE, SBC_CHARGED_TWICE]
+  summary: The company pays interest on overpayments caused by its own billing error, under 16 NYCRR Part 145. Request it, do not calculate it.
+- id: tax-refund
+  law: Tax Law section 1139(a)
+  title: Sales tax refund deadline
+  causes: [TAX_EXEMPT_CHARGED]
+  summary: A customer applies to the Tax Department for a refund of sales tax paid in error within three years.
+- id: tax-exempt
+  law: Tax Law section 1116(a)
+  title: Exempt organizations
+  causes: [TAX_EXEMPT_CHARGED]
+  summary: Qualifying exempt organizations do not owe sales tax. The exemption certificate on file is Form ST-119.1.

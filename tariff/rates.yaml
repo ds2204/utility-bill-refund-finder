@@ -1,0 +1,71 @@
+# Con Edison, Schedule for Electricity Service, P.S.C. No. 10 - Electricity.
+# Delivery rates, Rate I only. Transcribed from the published historical tariffs.
+# `hold: true` = the leaf revision in force that month was not available to read,
+# so the next revision's rates are used as a stand-in and findings are NOT claimed.
+source_base: https://www.coned.com/-/media/files/coned/documents/rates/electric/historical/psc-10/tariff/
+SC2:            # General - Small, Rate I, Leaf 397
+  leaf: "397"
+  periods:
+    - {from: 2021-01-01, revision: 14, pdf: sc-202101.pdf, customer: 28.10, energy_summer: 0.1468, energy_other: 0.1232}
+    - {from: 2022-01-01, revision: 15, pdf: sc-202201.pdf, customer: 28.10, energy_summer: 0.1584, energy_other: 0.1330}
+    - {from: 2023-08-01, revision: 17, pdf: sc-202308.pdf, customer: 30.00, energy_summer: 0.1751, energy_other: 0.1469}
+    - {from: 2024-01-01, revision: 18, pdf: null, hold: true, customer: 32.00, energy_summer: 0.1859, energy_other: 0.1559}
+    - {from: 2024-03-01, revision: 20, pdf: sc-202401.pdf, customer: 32.00, energy_summer: 0.1859, energy_other: 0.1559}  # leaf effective 2024-02-04
+    - {from: 2025-01-01, revision: 21, pdf: sc-202501.pdf, customer: 33.00, energy_summer: 0.1990, energy_other: 0.1669}
+    - {from: 2026-02-01, revision: 23, pdf: sc-202602.pdf, customer: 34.00, energy_summer: 0.2038, energy_other: 0.1709}
+SC9:            # General - Large, Rate I, Leaf 445.  LT = low tension, HT = high tension
+  leaf: "445"
+  periods:
+    # Until 2023 the first 5 kW is one flat monthly charge and there is no customer charge.
+    - from: 2021-01-01
+      revision: 14
+      pdf: sc-202101.pdf
+      LT: {customer: 0, first5_summer: 205.19, first5_other: 165.25, kw_summer: 29.06, kw_other: 22.95, energy: 0.0210}
+      HT: {customer: 0, first5_summer: 144.58, first5_other: 104.69, kw_summer: 20.28, kw_other: 14.15, energy: 0.0195}
+    - from: 2022-01-01
+      revision: 15
+      pdf: sc-202201.pdf
+      LT: {customer: 0, first5_summer: 219.36, first5_other: 176.57, kw_summer: 31.13, kw_other: 24.59, energy: 0.0210}
+      HT: {customer: 0, first5_summer: 154.43, first5_other: 111.69, kw_summer: 21.73, kw_other: 15.17, energy: 0.0195}
+    - from: 2023-08-01
+      revision: 17
+      pdf: sc-202308.pdf
+      LT: {customer: 0, first5_summer: 249.01, first5_other: 200.44, kw_summer: 35.51, kw_other: 28.09, energy: 0.0195}
+      HT: {customer: 0, first5_summer: 175.31, first5_other: 126.79, kw_summer: 24.85, kw_other: 17.40, energy: 0.0181}
+    # 2024 on: a customer charge, and one rate for every kW.
+    - from: 2024-01-01
+      revision: 18
+      pdf: null
+      hold: true
+      LT: {customer: 66.00, kw_summer: 39.27, kw_other: 30.73, energy: 0.0181}
+      HT: {customer: 66.00, kw_summer: 27.08, kw_other: 18.83, energy: 0.0168}
+    - from: 2024-04-01          # leaf effective 2024-03-16
+      revision: 19
+      pdf: sc-202401.pdf
+      LT: {customer: 66.00, kw_summer: 39.27, kw_other: 30.73, energy: 0.0181}
+      HT: {customer: 66.00, kw_summer: 27.08, kw_other: 18.83, energy: 0.0168}
+    - from: 2025-01-01
+      revision: 20
+      pdf: sc-202501.pdf
+      LT: {customer: 71.00, kw_summer: 42.80, kw_other: 33.50, energy: 0.0166}
+      HT: {customer: 71.00, kw_summer: 29.50, kw_other: 20.51, energy: 0.0154}
+    - from: 2026-02-01
+      revision: 22
+      pdf: sc-202602.pdf
+      LT: {customer: 72.00, kw_summer: 44.05, kw_other: 34.50, energy: 0.0154}
+      HT: {customer: 72.00, kw_summer: 30.41, kw_other: 21.17, energy: 0.0143}
+SBC:            # System Benefits Charge, General Rule 26.4 (Leaf 355), published statements
+  leaf: "355"
+  source_base: https://www.coned.com/-/media/files/coned/documents/rates/electric/psc-10/delivery/system-benefits-charge/
+  periods:
+    - {from: 2021-01-01, statement: 11, pdf: sbc-202101.pdf, per_kwh: 0.0054}
+    - {from: 2022-01-01, statement: 12, pdf: sbc-202201.pdf, per_kwh: 0.0050}
+    - {from: 2023-01-01, statement: 13, pdf: sbc-202301.pdf, per_kwh: 0.0052}
+    - {from: 2024-01-01, statement: 14, pdf: sbc-202401.pdf, per_kwh: 0.0065}
+    - {from: 2025-01-01, statement: 15, pdf: sbc-202501.pdf, per_kwh: 0.0066}
+    - {from: 2025-07-01, statement: 16, pdf: sbc-202507.pdf, per_kwh: 0.0047}
+    - {from: 2026-01-01, statement: null, pdf: sbc-202601.pdf, per_kwh: 0.0039}
+    # From March 2026 a company-administered EE/BE charge is added: per kWh (SC 2), per kW (SC 9).
+    - {from: 2026-03-01, statement: 18, pdf: sbc-202603.pdf, per_kwh: 0.0039, sc2_per_kwh: 0.0039, sc9_per_kw: 1.61}
+sales_tax: {rate: 0.08875, note: "New York City, commercial: 4% state + 4.5% city + 0.375% MCTD"}
+summer_months: [6, 7, 8, 9]
