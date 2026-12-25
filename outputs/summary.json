@@ -1,0 +1,23 @@
+{
+  "accounts": 40,
+  "bills": 2840,
+  "bills_with_an_error": 448,
+  "errors_found": 448,
+  "correct_bills_flagged": 0,
+  "errors_missed": 0,
+  "cause_named_correctly": 446,
+  "largest_dollar_gap_on_any_bill": 0.0,
+  "claims_ready": 19,
+  "accounts_with_a_claim": 18,
+  "refund_claimed": 547295.45,
+  "delivery_refund": 466933.28,
+  "sales_tax_refund": 80362.17,
+  "held_for_rate_check": 4883.22,
+  "past_deadline": 34980.22,
+  "sent_to_review": 2,
+  "overclaim_if_careless": {
+    "Coincident-demand rule applied to all years": 379297.25,
+    "Six years claimed on sales tax instead of three": 34980.22,
+    "Months with an unread rate leaf claimed anyway": 4883.22
+  }
+}

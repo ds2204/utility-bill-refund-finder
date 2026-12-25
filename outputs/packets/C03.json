@@ -1,0 +1,146 @@
+{
+ "claim_id": "C03",
+ "account_id": 1017,
+ "customer": "Office 1017",
+ "letter_date": "2026-12-01",
+ "send_to": "Con Edison",
+ "finding": "Peaks of two meters were added together instead of using the highest combined 30-minute demand.",
+ "refund_requested": 53281.06,
+ "delivery_part": 48937.81,
+ "sales_tax_part": 4343.25,
+ "bills_in_claim": 10,
+ "first_month": "2026-02",
+ "last_month": "2026-11",
+ "provisions": [
+  {
+   "leaf": "445",
+   "title": "SC 9 General - Large, Rate I",
+   "excerpt": "per kW of maximum demand",
+   "summary": "Demand and energy delivery charges, with separate low tension and high tension columns. Summer demand rates apply June through September."
+  },
+  {
+   "leaf": "84",
+   "rule": "10.4",
+   "title": "Maximum demand",
+   "excerpt": "maximum demand shall be the highest 30-minute integrated demand occurring during the billing period",
+   "summary": "Billed demand is the highest 30-minute reading in the billing period."
+  },
+  {
+   "leaf": "88",
+   "rule": "10.8",
+   "title": "Plural meters (Revision 5)",
+   "effective": "2026-02-01",
+   "summary": "From February 1, 2026, accounts with more than one AMI meter are billed on coincident maximum demand. Before that date the default was to add the meters' peaks, so earlier months are not claimable."
+  },
+  {
+   "leaf": "103",
+   "rule": "12.2",
+   "title": "Interest on overpayments",
+   "summary": "The company pays interest on overpayments caused by its own billing error, under 16 NYCRR Part 145. Request it, do not calculate it."
+  }
+ ],
+ "held_months": [],
+ "still_happening": true,
+ "monthly_detail": [
+  {
+   "month": "2026-02",
+   "bill_date": "2026-03-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 251.4,
+   "correct_kw": 171.1,
+   "billed_total": 10905.06,
+   "refund": 3016.22
+  },
+  {
+   "month": "2026-03",
+   "bill_date": "2026-04-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 278.5,
+   "correct_kw": 182.4,
+   "billed_total": 12686.99,
+   "refund": 3778.16
+  },
+  {
+   "month": "2026-04",
+   "bill_date": "2026-05-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 314.5,
+   "correct_kw": 205.0,
+   "billed_total": 14298.24,
+   "refund": 4304.97
+  },
+  {
+   "month": "2026-05",
+   "bill_date": "2026-06-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 359.5,
+   "correct_kw": 235.6,
+   "billed_total": 16309.48,
+   "refund": 4871.11
+  },
+  {
+   "month": "2026-06",
+   "bill_date": "2026-07-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 394.2,
+   "correct_kw": 253.9,
+   "billed_total": 22005.54,
+   "refund": 6974.63
+  },
+  {
+   "month": "2026-07",
+   "bill_date": "2026-08-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 422.7,
+   "correct_kw": 271.6,
+   "billed_total": 23648.35,
+   "refund": 7511.54
+  },
+  {
+   "month": "2026-08",
+   "bill_date": "2026-09-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 409.9,
+   "correct_kw": 276.1,
+   "billed_total": 22903.39,
+   "refund": 6651.5
+  },
+  {
+   "month": "2026-09",
+   "bill_date": "2026-10-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 392.2,
+   "correct_kw": 254.3,
+   "billed_total": 21907.61,
+   "refund": 6855.33
+  },
+  {
+   "month": "2026-10",
+   "bill_date": "2026-11-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 354.8,
+   "correct_kw": 229.2,
+   "billed_total": 16169.8,
+   "refund": 4937.93
+  },
+  {
+   "month": "2026-11",
+   "bill_date": "2026-12-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 316.9,
+   "correct_kw": 205.5,
+   "billed_total": 14348.17,
+   "refund": 4379.67
+  }
+ ]
+}

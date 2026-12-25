@@ -1,0 +1,47 @@
+{
+ "claim_id": "C17",
+ "account_id": 1010,
+ "customer": "Grocery 1010",
+ "letter_date": "2026-12-01",
+ "send_to": "Con Edison",
+ "finding": "June-September delivery rates were charged in a month outside that season.",
+ "refund_requested": 1423.62,
+ "delivery_part": 1307.58,
+ "sales_tax_part": 116.04,
+ "bills_in_claim": 1,
+ "first_month": "2025-05",
+ "last_month": "2025-05",
+ "provisions": [
+  {
+   "leaf": "397",
+   "title": "SC 2 General - Small, Rate I",
+   "summary": "Monthly customer charge plus a per-kWh delivery charge, higher in June through September. No demand charge."
+  },
+  {
+   "leaf": "445",
+   "title": "SC 9 General - Large, Rate I",
+   "excerpt": "per kW of maximum demand",
+   "summary": "Demand and energy delivery charges, with separate low tension and high tension columns. Summer demand rates apply June through September."
+  },
+  {
+   "leaf": "103",
+   "rule": "12.2",
+   "title": "Interest on overpayments",
+   "summary": "The company pays interest on overpayments caused by its own billing error, under 16 NYCRR Part 145. Request it, do not calculate it."
+  }
+ ],
+ "held_months": [],
+ "still_happening": false,
+ "monthly_detail": [
+  {
+   "month": "2025-05",
+   "bill_date": "2025-06-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 140.6,
+   "correct_kw": 140.6,
+   "billed_total": 7843.96,
+   "refund": 1423.62
+  }
+ ]
+}

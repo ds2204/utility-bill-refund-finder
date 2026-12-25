@@ -1,0 +1,92 @@
+{
+ "claim_id": "C16",
+ "account_id": 1022,
+ "customer": "Cold storage 1022",
+ "letter_date": "2026-12-01",
+ "send_to": "Con Edison",
+ "finding": "System Benefits Charge was billed at the previous statement's rate.",
+ "refund_requested": 1936.78,
+ "delivery_part": 1778.9,
+ "sales_tax_part": 157.88,
+ "bills_in_claim": 6,
+ "first_month": "2025-07",
+ "last_month": "2025-12",
+ "provisions": [
+  {
+   "leaf": "355",
+   "rule": "26.4",
+   "title": "System Benefits Charge",
+   "summary": "The surcharge is billed at the rate on the statement in effect for the month."
+  },
+  {
+   "leaf": "103",
+   "rule": "12.2",
+   "title": "Interest on overpayments",
+   "summary": "The company pays interest on overpayments caused by its own billing error, under 16 NYCRR Part 145. Request it, do not calculate it."
+  }
+ ],
+ "held_months": [],
+ "still_happening": false,
+ "monthly_detail": [
+  {
+   "month": "2025-07",
+   "bill_date": "2025-08-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 406.6,
+   "correct_kw": 406.6,
+   "billed_total": 24576.95,
+   "refund": 454.74
+  },
+  {
+   "month": "2025-08",
+   "bill_date": "2025-09-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 396.2,
+   "correct_kw": 396.2,
+   "billed_total": 24073.46,
+   "refund": 453.2
+  },
+  {
+   "month": "2025-09",
+   "bill_date": "2025-10-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 272.1,
+   "correct_kw": 272.1,
+   "billed_total": 16400.33,
+   "refund": 298.39
+  },
+  {
+   "month": "2025-10",
+   "bill_date": "2025-11-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 247.1,
+   "correct_kw": 247.1,
+   "billed_total": 12490.78,
+   "refund": 278.52
+  },
+  {
+   "month": "2025-11",
+   "bill_date": "2025-12-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 220.7,
+   "correct_kw": 220.7,
+   "billed_total": 11013.83,
+   "refund": 236.44
+  },
+  {
+   "month": "2025-12",
+   "bill_date": "2026-01-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 194.2,
+   "correct_kw": 194.2,
+   "billed_total": 9791.61,
+   "refund": 215.49
+  }
+ ]
+}

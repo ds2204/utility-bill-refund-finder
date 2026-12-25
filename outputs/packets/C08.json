@@ -1,0 +1,173 @@
+{
+ "claim_id": "C08",
+ "account_id": 1006,
+ "customer": "Hotel 1006",
+ "letter_date": "2026-12-01",
+ "send_to": "Con Edison",
+ "finding": "System Benefits Charge was billed twice.",
+ "refund_requested": 18888.37,
+ "delivery_part": 18888.37,
+ "sales_tax_part": 0.0,
+ "bills_in_claim": 14,
+ "first_month": "2022-09",
+ "last_month": "2023-10",
+ "provisions": [
+  {
+   "leaf": "355",
+   "rule": "26.4",
+   "title": "System Benefits Charge",
+   "summary": "The surcharge is billed at the rate on the statement in effect for the month."
+  },
+  {
+   "leaf": "103",
+   "rule": "12.2",
+   "title": "Interest on overpayments",
+   "summary": "The company pays interest on overpayments caused by its own billing error, under 16 NYCRR Part 145. Request it, do not calculate it."
+  }
+ ],
+ "held_months": [],
+ "still_happening": false,
+ "monthly_detail": [
+  {
+   "month": "2022-09",
+   "bill_date": "2022-10-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 582.9,
+   "correct_kw": 582.9,
+   "billed_total": 23441.03,
+   "refund": 1494.58
+  },
+  {
+   "month": "2022-10",
+   "bill_date": "2022-11-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 522.8,
+   "correct_kw": 522.8,
+   "billed_total": 17647.47,
+   "refund": 1396.98
+  },
+  {
+   "month": "2022-11",
+   "bill_date": "2022-12-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 450.4,
+   "correct_kw": 450.4,
+   "billed_total": 15099.51,
+   "refund": 1186.48
+  },
+  {
+   "month": "2022-12",
+   "bill_date": "2023-01-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 391.6,
+   "correct_kw": 391.6,
+   "billed_total": 13452.27,
+   "refund": 1081.23
+  },
+  {
+   "month": "2023-01",
+   "bill_date": "2023-02-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 371.0,
+   "correct_kw": 371.0,
+   "billed_total": 12637.49,
+   "refund": 1033.64
+  },
+  {
+   "month": "2023-02",
+   "bill_date": "2023-03-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 360.0,
+   "correct_kw": 360.0,
+   "billed_total": 11833.13,
+   "refund": 934.18
+  },
+  {
+   "month": "2023-03",
+   "bill_date": "2023-04-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 394.7,
+   "correct_kw": 394.7,
+   "billed_total": 13598.13,
+   "refund": 1124.56
+  },
+  {
+   "month": "2023-04",
+   "bill_date": "2023-05-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 446.8,
+   "correct_kw": 446.8,
+   "billed_total": 15137.71,
+   "refund": 1233.04
+  },
+  {
+   "month": "2023-05",
+   "bill_date": "2023-06-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 510.4,
+   "correct_kw": 510.4,
+   "billed_total": 17568.97,
+   "refund": 1453.61
+  },
+  {
+   "month": "2023-06",
+   "bill_date": "2023-07-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 556.7,
+   "correct_kw": 556.7,
+   "billed_total": 22950.11,
+   "refund": 1554.16
+  },
+  {
+   "month": "2023-07",
+   "bill_date": "2023-08-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 606.7,
+   "correct_kw": 606.7,
+   "billed_total": 25019.77,
+   "refund": 1695.81
+  },
+  {
+   "month": "2023-08",
+   "bill_date": "2023-09-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 595.3,
+   "correct_kw": 595.3,
+   "billed_total": 26254.53,
+   "refund": 1691.39
+  },
+  {
+   "month": "2023-09",
+   "bill_date": "2023-10-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 565.6,
+   "correct_kw": 565.6,
+   "billed_total": 24630.09,
+   "refund": 1553.82
+  },
+  {
+   "month": "2023-10",
+   "bill_date": "2023-11-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 516.2,
+   "correct_kw": 516.2,
+   "billed_total": 18503.95,
+   "refund": 1454.89
+  }
+ ],
+ "deadline_note": "Related sales tax is claimed only on bills dated in the three years before the letter. sales_tax_part is already limited to those bills."
+}

@@ -1,0 +1,23 @@
+claim_id,attempt,caught_by,check,ai_wrote,expected
+C01,1,code,stale request,We also ask that the account be moved to the high tension column going forward,billing was already corrected; ask only for the refund
+C02,1,code,stale request,45 in delivery charges and to bill the account at high tension going forward,billing was already corrected; ask only for the refund
+C02,1,person,misread tariff,"demand and energy delivery charges ""per kW of maximum demand""",only the demand charge is per kW; energy is charged per kWh (Leaf 445)
+C04,1,code,stale request,We ask the company to correct the demand source on this account,billing was already corrected; ask only for the refund
+C05,1,code,stale request,the company to correct the demand source on this account,billing was already corrected; ask only for the refund
+C06,1,code,stale request,71 in delivery charges and to correct the demand source on this account,billing was already corrected; ask only for the refund
+C07,1,code,bill count,2023: 1 bills,2 bills
+C07,1,code,arithmetic,2023: $514.92,"$1,083.12"
+C07,1,code,bill count,total: 29 bills,30 bills
+C07,1,code,arithmetic,"total: $19,865.90","$20,434.10"
+C07,1,code,dollar amount,"$19,865.90",not in the packet or the tariff
+C07,1,code,dollar amount,(missing),"must state the refund requested, $20,434.10"
+C07,1,person,wrong recipient,asks the Tax Department to correct the exemption status on the account record,that record belongs to the utility; ask the Tax Department only for the refund
+C10,1,person,wrong recipient,asks the Tax Department to correct the exemption status on the account record,that record belongs to the utility; ask the Tax Department only for the refund
+C11,1,code,bill count,2023: 1 bills,2 bills
+C11,1,code,arithmetic,2023: $708.77,"$1,477.01"
+C11,1,code,bill count,total: 13 bills,14 bills
+C11,1,code,arithmetic,"total: $12,380.30","$13,148.54"
+C11,1,code,dollar amount,"$12,380.30",not in the packet or the tariff
+C11,1,code,dollar amount,(missing),"must state the refund requested, $13,148.54"
+C13,1,code,stale request,"Refund by calendar year Please issue a corrected account for Account 1013 that moves it to SC 9, and send us a written response to this claim",billing was already corrected; ask only for the refund
+C16,1,person,stale request,"asks for the account to be billed ""at the current statement rate""",billing was already corrected in January 2026; ask only for the refund

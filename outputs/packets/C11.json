@@ -1,0 +1,144 @@
+{
+ "claim_id": "C11",
+ "account_id": 1032,
+ "customer": "Museum 1032",
+ "letter_date": "2026-12-01",
+ "send_to": "NYS Tax Department",
+ "finding": "Sales tax was charged although an exemption certificate was on file.",
+ "refund_requested": 13148.54,
+ "delivery_part": 0.0,
+ "sales_tax_part": 13148.54,
+ "bills_in_claim": 14,
+ "first_month": "2023-11",
+ "last_month": "2024-12",
+ "provisions": [
+  {
+   "law": "Tax Law section 1139(a)",
+   "title": "Sales tax refund deadline",
+   "summary": "A customer applies to the Tax Department for a refund of sales tax paid in error within three years."
+  },
+  {
+   "law": "Tax Law section 1116(a)",
+   "title": "Exempt organizations",
+   "summary": "Qualifying exempt organizations do not owe sales tax. The exemption certificate on file is Form ST-119.1."
+  }
+ ],
+ "held_months": [],
+ "still_happening": false,
+ "monthly_detail": [
+  {
+   "month": "2023-11",
+   "bill_date": "2023-12-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 9424.52,
+   "refund": 768.24
+  },
+  {
+   "month": "2023-12",
+   "bill_date": "2024-01-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 8694.91,
+   "refund": 708.77
+  },
+  {
+   "month": "2024-01",
+   "bill_date": "2024-02-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 8297.03,
+   "refund": 676.34
+  },
+  {
+   "month": "2024-02",
+   "bill_date": "2024-03-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 8106.23,
+   "refund": 660.78
+  },
+  {
+   "month": "2024-03",
+   "bill_date": "2024-04-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 9035.95,
+   "refund": 736.57
+  },
+  {
+   "month": "2024-04",
+   "bill_date": "2024-05-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 10265.66,
+   "refund": 836.81
+  },
+  {
+   "month": "2024-05",
+   "bill_date": "2024-06-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 11991.13,
+   "refund": 977.46
+  },
+  {
+   "month": "2024-06",
+   "bill_date": "2024-07-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 15518.96,
+   "refund": 1265.04
+  },
+  {
+   "month": "2024-07",
+   "bill_date": "2024-08-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 16477.19,
+   "refund": 1343.15
+  },
+  {
+   "month": "2024-08",
+   "bill_date": "2024-09-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 16509.57,
+   "refund": 1345.79
+  },
+  {
+   "month": "2024-09",
+   "bill_date": "2024-10-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 15630.86,
+   "refund": 1274.16
+  },
+  {
+   "month": "2024-10",
+   "bill_date": "2024-11-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 11991.9,
+   "refund": 977.53
+  },
+  {
+   "month": "2024-11",
+   "bill_date": "2024-12-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 10274.16,
+   "refund": 837.5
+  },
+  {
+   "month": "2024-12",
+   "bill_date": "2025-01-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 9082.89,
+   "refund": 740.4
+  }
+ ],
+ "deadline_note": "The three-year limit runs on the bill date, not the service month. Every bill in monthly_detail is inside it, so claim all of them. Earlier bills were also taxed but are past the deadline.",
+ "exemption_certificate_date": "2023-09-01"
+}

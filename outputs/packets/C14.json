@@ -1,0 +1,312 @@
+{
+ "claim_id": "C14",
+ "account_id": 1018,
+ "customer": "House of worship 1018",
+ "letter_date": "2026-12-01",
+ "send_to": "NYS Tax Department",
+ "finding": "Sales tax was charged although an exemption certificate was on file.",
+ "refund_requested": 5259.99,
+ "delivery_part": 0.0,
+ "sales_tax_part": 5259.99,
+ "bills_in_claim": 35,
+ "first_month": "2024-01",
+ "last_month": "2026-11",
+ "provisions": [
+  {
+   "law": "Tax Law section 1139(a)",
+   "title": "Sales tax refund deadline",
+   "summary": "A customer applies to the Tax Department for a refund of sales tax paid in error within three years."
+  },
+  {
+   "law": "Tax Law section 1116(a)",
+   "title": "Exempt organizations",
+   "summary": "Qualifying exempt organizations do not owe sales tax. The exemption certificate on file is Form ST-119.1."
+  }
+ ],
+ "held_months": [],
+ "still_happening": true,
+ "monthly_detail": [
+  {
+   "month": "2024-01",
+   "bill_date": "2024-02-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1246.54,
+   "refund": 101.61
+  },
+  {
+   "month": "2024-02",
+   "bill_date": "2024-03-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1236.73,
+   "refund": 100.81
+  },
+  {
+   "month": "2024-03",
+   "bill_date": "2024-04-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1361.65,
+   "refund": 111.0
+  },
+  {
+   "month": "2024-04",
+   "bill_date": "2024-05-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1529.86,
+   "refund": 124.71
+  },
+  {
+   "month": "2024-05",
+   "bill_date": "2024-06-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1723.08,
+   "refund": 140.46
+  },
+  {
+   "month": "2024-06",
+   "bill_date": "2024-07-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 2296.29,
+   "refund": 187.18
+  },
+  {
+   "month": "2024-07",
+   "bill_date": "2024-08-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 2449.3,
+   "refund": 199.66
+  },
+  {
+   "month": "2024-08",
+   "bill_date": "2024-09-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 2403.0,
+   "refund": 195.88
+  },
+  {
+   "month": "2024-09",
+   "bill_date": "2024-10-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 2278.82,
+   "refund": 185.76
+  },
+  {
+   "month": "2024-10",
+   "bill_date": "2024-11-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 2091.52,
+   "refund": 141.01
+  },
+  {
+   "month": "2024-11",
+   "bill_date": "2024-12-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1502.15,
+   "refund": 122.45
+  },
+  {
+   "month": "2024-12",
+   "bill_date": "2025-01-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1368.34,
+   "refund": 111.54
+  },
+  {
+   "month": "2025-01",
+   "bill_date": "2025-02-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1294.28,
+   "refund": 105.5
+  },
+  {
+   "month": "2025-02",
+   "bill_date": "2025-03-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1300.99,
+   "refund": 106.05
+  },
+  {
+   "month": "2025-03",
+   "bill_date": "2025-04-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1406.63,
+   "refund": 114.66
+  },
+  {
+   "month": "2025-04",
+   "bill_date": "2025-05-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1618.21,
+   "refund": 131.91
+  },
+  {
+   "month": "2025-05",
+   "bill_date": "2025-06-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1821.64,
+   "refund": 148.49
+  },
+  {
+   "month": "2025-06",
+   "bill_date": "2025-07-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 2380.55,
+   "refund": 194.05
+  },
+  {
+   "month": "2025-07",
+   "bill_date": "2025-08-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 2525.15,
+   "refund": 205.84
+  },
+  {
+   "month": "2025-08",
+   "bill_date": "2025-09-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 2539.68,
+   "refund": 207.02
+  },
+  {
+   "month": "2025-09",
+   "bill_date": "2025-10-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 2424.7,
+   "refund": 197.65
+  },
+  {
+   "month": "2025-10",
+   "bill_date": "2025-11-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1786.81,
+   "refund": 145.65
+  },
+  {
+   "month": "2025-11",
+   "bill_date": "2025-12-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1580.43,
+   "refund": 128.83
+  },
+  {
+   "month": "2025-12",
+   "bill_date": "2026-01-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1387.94,
+   "refund": 113.14
+  },
+  {
+   "month": "2026-01",
+   "bill_date": "2026-02-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1317.34,
+   "refund": 107.38
+  },
+  {
+   "month": "2026-02",
+   "bill_date": "2026-03-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1279.88,
+   "refund": 104.33
+  },
+  {
+   "month": "2026-03",
+   "bill_date": "2026-04-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1466.51,
+   "refund": 119.54
+  },
+  {
+   "month": "2026-04",
+   "bill_date": "2026-05-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1665.22,
+   "refund": 135.74
+  },
+  {
+   "month": "2026-05",
+   "bill_date": "2026-06-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1899.85,
+   "refund": 154.87
+  },
+  {
+   "month": "2026-06",
+   "bill_date": "2026-07-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 2465.3,
+   "refund": 200.96
+  },
+  {
+   "month": "2026-07",
+   "bill_date": "2026-08-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 2656.92,
+   "refund": 216.58
+  },
+  {
+   "month": "2026-08",
+   "bill_date": "2026-09-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 2602.59,
+   "refund": 212.15
+  },
+  {
+   "month": "2026-09",
+   "bill_date": "2026-10-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 2479.77,
+   "refund": 202.14
+  },
+  {
+   "month": "2026-10",
+   "bill_date": "2026-11-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1860.36,
+   "refund": 151.65
+  },
+  {
+   "month": "2026-11",
+   "bill_date": "2026-12-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_total": 1641.29,
+   "refund": 133.79
+  }
+ ],
+ "deadline_note": "The three-year limit runs on the bill date, not the service month. Every bill in monthly_detail is inside it, so claim all of them.",
+ "exemption_certificate_date": "2016-01-01"
+}

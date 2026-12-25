@@ -1,0 +1,288 @@
+{
+ "claim_id": "C13",
+ "account_id": 1013,
+ "customer": "Laundry 1013",
+ "letter_date": "2026-12-01",
+ "send_to": "Con Edison",
+ "finding": "Account stayed on SC 2 after its demand passed the SC 2 limit; it should have moved to SC 9.",
+ "refund_requested": 5749.37,
+ "delivery_part": 5564.49,
+ "sales_tax_part": 184.88,
+ "bills_in_claim": 24,
+ "first_month": "2022-07",
+ "last_month": "2024-09",
+ "provisions": [
+  {
+   "leaf": "397",
+   "title": "SC 2 General - Small, Rate I",
+   "summary": "Monthly customer charge plus a per-kWh delivery charge, higher in June through September. No demand charge."
+  },
+  {
+   "leaf": "445",
+   "title": "SC 9 General - Large, Rate I",
+   "excerpt": "per kW of maximum demand",
+   "summary": "Demand and energy delivery charges, with separate low tension and high tension columns. Summer demand rates apply June through September."
+  },
+  {
+   "leaf": "401",
+   "title": "SC 2 Special Provision C",
+   "excerpt": "exceeds 10 kilowatts of maximum demand in two consecutive months",
+   "summary": "After two consecutive months above 10 kW, the customer is billed under the classification that fits its use from then on."
+  },
+  {
+   "leaf": "103",
+   "rule": "12.2",
+   "title": "Interest on overpayments",
+   "summary": "The company pays interest on overpayments caused by its own billing error, under 16 NYCRR Part 145. Request it, do not calculate it."
+  }
+ ],
+ "held_months": [
+  "2024-01",
+  "2024-02",
+  "2024-03"
+ ],
+ "still_happening": false,
+ "monthly_detail": [
+  {
+   "month": "2022-07",
+   "bill_date": "2022-08-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 20.1,
+   "correct_kw": 20.1,
+   "billed_total": 1254.38,
+   "refund": 283.85
+  },
+  {
+   "month": "2022-08",
+   "bill_date": "2022-09-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 19.99,
+   "correct_kw": 19.99,
+   "billed_total": 1256.87,
+   "refund": 289.2
+  },
+  {
+   "month": "2022-09",
+   "bill_date": "2022-10-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 18.86,
+   "correct_kw": 18.86,
+   "billed_total": 1153.51,
+   "refund": 244.55
+  },
+  {
+   "month": "2022-10",
+   "bill_date": "2022-11-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 17.44,
+   "correct_kw": 17.44,
+   "billed_total": 916.15,
+   "refund": 205.76
+  },
+  {
+   "month": "2022-11",
+   "bill_date": "2022-12-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 14.78,
+   "correct_kw": 14.78,
+   "billed_total": 784.24,
+   "refund": 172.83
+  },
+  {
+   "month": "2022-12",
+   "bill_date": "2023-01-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 13.22,
+   "correct_kw": 13.22,
+   "billed_total": 714.82,
+   "refund": 159.45
+  },
+  {
+   "month": "2023-01",
+   "bill_date": "2023-02-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 11.92,
+   "correct_kw": 11.92,
+   "billed_total": 662.55,
+   "refund": 151.77
+  },
+  {
+   "month": "2023-02",
+   "bill_date": "2023-03-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 12.23,
+   "correct_kw": 12.23,
+   "billed_total": 602.51,
+   "refund": 99.45
+  },
+  {
+   "month": "2023-03",
+   "bill_date": "2023-04-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 13.56,
+   "correct_kw": 13.56,
+   "billed_total": 717.62,
+   "refund": 152.43
+  },
+  {
+   "month": "2023-04",
+   "bill_date": "2023-05-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 15.22,
+   "correct_kw": 15.22,
+   "billed_total": 785.18,
+   "refund": 161.9
+  },
+  {
+   "month": "2023-05",
+   "bill_date": "2023-06-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 16.95,
+   "correct_kw": 16.95,
+   "billed_total": 919.99,
+   "refund": 219.71
+  },
+  {
+   "month": "2023-06",
+   "bill_date": "2023-07-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 18.79,
+   "correct_kw": 18.79,
+   "billed_total": 1154.88,
+   "refund": 246.73
+  },
+  {
+   "month": "2023-07",
+   "bill_date": "2023-08-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 20.65,
+   "correct_kw": 20.65,
+   "billed_total": 1256.23,
+   "refund": 267.01
+  },
+  {
+   "month": "2023-08",
+   "bill_date": "2023-09-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 20.03,
+   "correct_kw": 20.03,
+   "billed_total": 1382.04,
+   "refund": 316.87
+  },
+  {
+   "month": "2023-09",
+   "bill_date": "2023-10-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 18.98,
+   "correct_kw": 18.98,
+   "billed_total": 1273.28,
+   "refund": 267.95
+  },
+  {
+   "month": "2023-10",
+   "bill_date": "2023-11-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 17.07,
+   "correct_kw": 17.07,
+   "billed_total": 1009.2,
+   "refund": 241.79
+  },
+  {
+   "month": "2023-11",
+   "bill_date": "2023-12-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 14.79,
+   "correct_kw": 14.79,
+   "billed_total": 865.29,
+   "refund": 212.43
+  },
+  {
+   "month": "2023-12",
+   "bill_date": "2024-01-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 13.14,
+   "correct_kw": 13.14,
+   "billed_total": 788.63,
+   "refund": 198.69
+  },
+  {
+   "month": "2024-04",
+   "bill_date": "2024-05-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 15.08,
+   "correct_kw": 15.08,
+   "billed_total": 920.32,
+   "refund": 209.8
+  },
+  {
+   "month": "2024-05",
+   "bill_date": "2024-06-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 17.01,
+   "correct_kw": 17.01,
+   "billed_total": 1077.85,
+   "refund": 278.89
+  },
+  {
+   "month": "2024-06",
+   "bill_date": "2024-07-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 18.81,
+   "correct_kw": 18.81,
+   "billed_total": 1357.88,
+   "refund": 312.64
+  },
+  {
+   "month": "2024-07",
+   "bill_date": "2024-08-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 20.01,
+   "correct_kw": 20.01,
+   "billed_total": 1479.38,
+   "refund": 367.3
+  },
+  {
+   "month": "2024-08",
+   "bill_date": "2024-09-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 19.87,
+   "correct_kw": 19.87,
+   "billed_total": 1475.19,
+   "refund": 369.63
+  },
+  {
+   "month": "2024-09",
+   "bill_date": "2024-10-01",
+   "billed_class": "SC2",
+   "correct_class": "SC9",
+   "billed_kw": 18.71,
+   "correct_kw": 18.71,
+   "billed_total": 1359.98,
+   "refund": 318.74
+  }
+ ],
+ "deadline_note": "Related sales tax is claimed only on bills dated in the three years before the letter. sales_tax_part is already limited to those bills."
+}

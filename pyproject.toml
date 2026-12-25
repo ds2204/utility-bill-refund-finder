@@ -1,0 +1,13 @@
+[project]
+name = "refund-finder"
+version = "1.0.0"
+description = "Audit commercial electric bills against a published tariff and draft verified refund claims"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "pandas>=2.2", "PyYAML>=6.0", "openpyxl>=3.1", "matplotlib>=3.9"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 140

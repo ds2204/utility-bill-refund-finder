@@ -1,0 +1,47 @@
+{
+ "claim_id": "C21",
+ "account_id": 1018,
+ "customer": "House of worship 1018",
+ "letter_date": "2026-12-01",
+ "send_to": "Con Edison",
+ "finding": "June-September delivery rates were charged in a month outside that season.",
+ "refund_requested": 361.68,
+ "delivery_part": 332.2,
+ "sales_tax_part": 29.48,
+ "bills_in_claim": 1,
+ "first_month": "2024-10",
+ "last_month": "2024-10",
+ "provisions": [
+  {
+   "leaf": "397",
+   "title": "SC 2 General - Small, Rate I",
+   "summary": "Monthly customer charge plus a per-kWh delivery charge, higher in June through September. No demand charge."
+  },
+  {
+   "leaf": "445",
+   "title": "SC 9 General - Large, Rate I",
+   "excerpt": "per kW of maximum demand",
+   "summary": "Demand and energy delivery charges, with separate low tension and high tension columns. Summer demand rates apply June through September."
+  },
+  {
+   "leaf": "103",
+   "rule": "12.2",
+   "title": "Interest on overpayments",
+   "summary": "The company pays interest on overpayments caused by its own billing error, under 16 NYCRR Part 145. Request it, do not calculate it."
+  }
+ ],
+ "held_months": [],
+ "still_happening": false,
+ "monthly_detail": [
+  {
+   "month": "2024-10",
+   "bill_date": "2024-11-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 38.9,
+   "correct_kw": 38.9,
+   "billed_total": 2091.52,
+   "refund": 361.68
+  }
+ ]
+}

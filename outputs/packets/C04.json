@@ -1,0 +1,129 @@
+{
+ "claim_id": "C04",
+ "account_id": 1021,
+ "customer": "Retail 1021",
+ "letter_date": "2026-12-01",
+ "send_to": "Con Edison",
+ "finding": "Billed demand matches a different account's meter in the same building.",
+ "refund_requested": 33520.38,
+ "delivery_part": 30787.94,
+ "sales_tax_part": 2732.44,
+ "bills_in_claim": 9,
+ "first_month": "2025-02",
+ "last_month": "2025-10",
+ "provisions": [
+  {
+   "leaf": "445",
+   "title": "SC 9 General - Large, Rate I",
+   "excerpt": "per kW of maximum demand",
+   "summary": "Demand and energy delivery charges, with separate low tension and high tension columns. Summer demand rates apply June through September."
+  },
+  {
+   "leaf": "84",
+   "rule": "10.4",
+   "title": "Maximum demand",
+   "excerpt": "maximum demand shall be the highest 30-minute integrated demand occurring during the billing period",
+   "summary": "Billed demand is the highest 30-minute reading in the billing period."
+  },
+  {
+   "leaf": "103",
+   "rule": "12.2",
+   "title": "Interest on overpayments",
+   "summary": "The company pays interest on overpayments caused by its own billing error, under 16 NYCRR Part 145. Request it, do not calculate it."
+  }
+ ],
+ "held_months": [],
+ "still_happening": false,
+ "monthly_detail": [
+  {
+   "month": "2025-02",
+   "bill_date": "2025-03-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 89.3,
+   "correct_kw": 24.0,
+   "billed_total": 3524.28,
+   "refund": 2381.69
+  },
+  {
+   "month": "2025-03",
+   "bill_date": "2025-04-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 96.8,
+   "correct_kw": 26.4,
+   "billed_total": 3836.15,
+   "refund": 2567.71
+  },
+  {
+   "month": "2025-04",
+   "bill_date": "2025-05-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 110.1,
+   "correct_kw": 29.9,
+   "billed_total": 4344.66,
+   "refund": 2925.15
+  },
+  {
+   "month": "2025-05",
+   "bill_date": "2025-06-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 123.5,
+   "correct_kw": 33.3,
+   "billed_total": 4877.08,
+   "refund": 3289.88
+  },
+  {
+   "month": "2025-06",
+   "bill_date": "2025-07-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 135.1,
+   "correct_kw": 37.6,
+   "billed_total": 6688.65,
+   "refund": 4543.36
+  },
+  {
+   "month": "2025-07",
+   "bill_date": "2025-08-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 148.0,
+   "correct_kw": 39.1,
+   "billed_total": 7289.99,
+   "refund": 5074.58
+  },
+  {
+   "month": "2025-08",
+   "bill_date": "2025-09-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 146.4,
+   "correct_kw": 39.9,
+   "billed_total": 7214.78,
+   "refund": 4962.74
+  },
+  {
+   "month": "2025-09",
+   "bill_date": "2025-10-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 134.9,
+   "correct_kw": 37.0,
+   "billed_total": 6653.01,
+   "refund": 4561.99
+  },
+  {
+   "month": "2025-10",
+   "bill_date": "2025-11-01",
+   "billed_class": "SC9",
+   "correct_class": "SC9",
+   "billed_kw": 122.3,
+   "correct_kw": 34.2,
+   "billed_total": 4808.51,
+   "refund": 3213.28
+  }
+ ]
+}

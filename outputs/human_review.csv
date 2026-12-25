@@ -1,0 +1,5 @@
+claim_id,attempt,check,ai_wrote,expected
+C02,1,misread tariff,"demand and energy delivery charges ""per kW of maximum demand""","only the demand charge is per kW; energy is charged per kWh (Leaf 445)"
+C16,1,stale request,"asks for the account to be billed ""at the current statement rate""",billing was already corrected in January 2026; ask only for the refund
+C10,1,wrong recipient,asks the Tax Department to correct the exemption status on the account record,that record belongs to the utility; ask the Tax Department only for the refund
+C07,1,wrong recipient,asks the Tax Department to correct the exemption status on the account record,that record belongs to the utility; ask the Tax Department only for the refund

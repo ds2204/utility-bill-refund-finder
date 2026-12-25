@@ -1,0 +1,27 @@
+SYNTHETIC SAMPLE - not a real claim
+
+**To:** Con Edison
+
+**From:** UtiliBill Audit, on behalf of Grocery 1010
+
+**Date:** December 1, 2026
+
+**Re:** Claim C17, Account 1010
+
+Grocery 1010 was billed for May 2025 at the June-through-September delivery rates. Under leaf 445, summer demand rates apply June through September, so the summer rates should not have been applied to the May 2025 bill.
+
+For example, the May 2025 bill was calculated on 140.6 kW of demand and totaled $7,843.96. The refund for that month is $1,423.62.
+
+We ask Con Edison to refund $1,423.62, made up of $1,307.58 in delivery charges and $116.04 in sales tax. We also request interest on this overpayment under leaf 103, rule 12.2.
+
+**Refund by calendar year**
+
+| Year | Bills | Refund |
+|---|---|---|
+| 2025 | 1 | $1,423.62 |
+| Total | 1 | $1,423.62 |
+
+Please issue a corrected account for Account 1010 that bills May at the non-summer rates, and send us a written response to this claim.
+
+Claims Analyst
+UtiliBill Audit
